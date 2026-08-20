@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+
+<script src="app.js"></script>
+    <title>Açaí Admin</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            AÇAÍ <span>ADMIN</span>
+        </div>
+
+        <nav>
+
+            <button class="nav-item active" data-page="dashboard">
+                Dashboard
+            </button>
+
+            <button class="nav-item" data-page="pedidos">
+                Pedidos
+            </button>
+
+            <button class="nav-item" data-page="produtos">
+                Produtos
+            </button>
+
+            <button class="nav-item" data-page="clientes">
+                Clientes
+            </button>
+
+            <button class="nav-item" data-page="financeiro">
+                Financeiro
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            Açaí Admin v1.0
+        </div>
+
+    </aside>
+
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div>
+                <h1 id="page-title">Dashboard</h1>
+                <p id="page-subtitle">
+                    Visão geral do negócio
+                </p>
+            </div>
+
+            <div class="admin-user">
+                Administrador
+            </div>
+
+        </header>
+
+
+        <section id="app">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <span>Faturamento</span>
+
+                    <strong id="faturamento">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>Pedidos</span>
+
+                    <strong id="total-pedidos">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>Ticket médio</span>
+
+                    <strong id="ticket-medio">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>Clientes</span>
+
+                    <strong id="total-clientes">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Pedidos recentes</h2>
+
+                        <p>
+                            Últimos pedidos registrados
+                        </p>
+                    </div>
+
+                    <button id="btn-atualizar">
+                        Atualizar
+                    </button>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>ID</th>
+                                <th>Cliente</th>
+                                <th>Valor</th>
+                                <th>Status</th>
+                                <th>Data</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="tabela-pedidos">
+
+                            <tr>
+
+                                <td colspan="5">
+                                    Carregando pedidos...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    
+
+</body>
+
+</html>
